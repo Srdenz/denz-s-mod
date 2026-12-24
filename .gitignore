@@ -1,0 +1,24 @@
+# Rust build artifacts
+source_rust/target/
+**/*.rs.bk
+
+# Android / Gradle build artifacts & private signing keys
+source_android/.gradle/
+source_android/app/build/
+source_android/build/
+source_android/local.properties
+source_android/.idea/
+*.jks
+*.keystore
+
+# Compiled binaries & runtime config (publish .exe and .apk in GitHub Releases)
+*.exe
+*.apk
+fh6_config.json
+recordings/
+*.mp4
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+*.log
