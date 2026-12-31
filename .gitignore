@@ -1,0 +1,29 @@
+# Rust build output
+source_rust/target/
+
+# Android build output & IDE files
+source_android/.gradle/
+source_android/build/
+source_android/app/build/
+source_android/.idea/
+source_android/local.properties
+source_android/*.iml
+
+# Signing & secrets (NEVER commit these!)
+source_android/keystore.properties
+*.jks
+*.keystore
+*.pfx
+*.pem
+.env
+
+# Runtime config / recordings / binaries
+fh6_config.json
+*.exe
+*.apk
+*.mp4
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db

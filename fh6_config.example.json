@@ -1,0 +1,8 @@
+{
+  "hud_memory_addr": 0,
+  "cam_y_addr": 0,
+  "cam_yaw_addr": 0,
+  "rec_dir": "",
+  "game_profile": "FH6",
+  "opentrack_enabled": false
+}
